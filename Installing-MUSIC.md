@@ -1,9 +1,9 @@
 # Prerequisites
 
 MUSIC requires the following libraries:
-- [FFTW3](https://www.fftw.org)
+- [FFTW3](https://www.fftw.org) (non-MPI, multi-threaded double precision version)
 - [GSL](https://www.gnu.org/software/gsl/)
-- [HDF5](https://www.hdfgroup.org/solutions/hdf5/)
+- [HDF5](https://www.hdfgroup.org/solutions/hdf5/) (non-MPI version)
 - [CMake](https://cmake.org)
 
 ## Installation on HPC clusters
