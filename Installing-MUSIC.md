@@ -7,7 +7,10 @@ MUSIC requires the following libraries:
 - [CMake](https://cmake.org)
 
 ## Installation on HPC clusters
-Most HPC installations have these libraries pre-installed and they can be simply loaded via `module load'. 
+Most HPC installations have these libraries pre-installed and they can be simply loaded via `module load`. You can check which modules are available on your system by running typically
+```
+  module avail
+``` 
 
 ## Installation on Linux
 These libraries are available through the `apt` package manager of linux. Make sure to install the double precision, multi-threaded version of FFTW3. 
